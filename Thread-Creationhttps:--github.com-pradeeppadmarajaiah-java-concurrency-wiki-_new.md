@@ -31,3 +31,5 @@ Thread sampleThread = new Thread(new SampleThread());
 
 sampleThread.run();
 
+**Refer** 
+* Difference between start and run method in Thread: http://javarevisited.blogspot.in/2012/03/difference-between-start-and-run-method.html#axzz4gfr5tjiI
