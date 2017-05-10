@@ -12,3 +12,4 @@
 * API to check the type of thread is isDaemon();
 
 
+**JVM itself will exist when all the user threads have terminated**
