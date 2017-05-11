@@ -7,6 +7,6 @@
 * getName() -- (get the name of the thread)
 * getId() -- (get the thread id)
 * currentThread() -- (object of the current thread)
+* isInterrupted() -- (Tests whether the current thread has been interrupted. which is called by interrupt() method)
 
-
-### TODO : interrupt()
+**Refer Dealing with interrupts in detail** : https://www.ibm.com/developerworks/library/j-jtp05236/
