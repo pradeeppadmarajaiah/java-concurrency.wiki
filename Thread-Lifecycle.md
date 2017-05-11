@@ -1,7 +1,7 @@
 ### **Six States**
 
 * **New** 
-  * Thread is created but not started.
+  * Thread is created but not started. JVM allocates resources required to run the thread.
   * new Thread()
 
 * **Runnable**
