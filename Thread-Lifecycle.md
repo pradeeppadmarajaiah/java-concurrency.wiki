@@ -25,4 +25,12 @@
 * **Terminated**
    * when run() method exists
 
-Note: Thread can be in only one state in a specific.
+**Note**: Thread can be in only one state in a specific.
+
+**Reference**
+https://docs.oracle.com/javase/7/docs/api/java/lang/Thread.State.html#WAITING
+
+**Complete Running Sample to print the Thread state**
+
+https://github.com/pradeeppadmarajaiah/java-concurrency/blob/master/src/com/basics/creation/ThreadState.java
+
